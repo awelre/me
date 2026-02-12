@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLASHSOUND | DISTRIBUTION</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Dela Gothic One', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            text-transform: uppercase;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        .header { text-align: center; margin-bottom: 30px; }
+        h1 { 
+            font-size: clamp(2.5rem, 10vw, 5rem); 
+            margin: 0; 
+            letter-spacing: 2px; 
+        }
+        .sub { 
+            font-size: 0.9rem; 
+            color: #555; 
+            margin-top: 10px; 
+            letter-spacing: 1px;
+            font-family: sans-serif;
+        }
+
+        /* ПРАВИЛА (КАК В MIDDLE MUSIC) */
+        .rules-container {
+            max-width: 600px;
+            width: 100%;
+            margin: 40px 0;
+            text-align: left;
+            border-left: 3px solid #fff;
+            padding-left: 20px;
+            font-family: sans-serif; /* Для текста правил лучше обычный шрифт */
+            text-transform: none;
+        }
+
+        .rules-container h2 {
+            font-family: 'Dela Gothic One', sans-serif;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .rules-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            color: #aaa;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .rules-list li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .rules-list li::before {
+            content: "—";
+            margin-right: 10px;
+            color: #fff;
+        }
+
+        .stats {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .stat-item { text-align: center; }
+        .stat-num { display: block; font-size: 1.8rem; }
+        .stat-label { 
+            font-size: 0.6rem; 
+            color: #444; 
+            font-family: sans-serif; 
+        }
+
+        .stores {
+            display: flex;
+            gap: 25px;
+            font-size: 1.5rem;
+            color: #222;
+            margin-bottom: 50px;
+        }
+
+        .btn {
+            padding: 18px 50px;
+            border: 2px solid #fff;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            text-align: center;
+        }
+        .btn:hover { 
+            background: #fff; 
+            color: #000; 
+        }
+
+        footer { 
+            margin-top: auto;
+            padding-top: 50px;
+            font-size: 0.6rem;
+            color: #222; 
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>FLASHSOUND</h1>
+        <div class="sub">Music Label / Digital Distribution</div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-item">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">ТРЕКОВ</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">ПЛОЩАДОК</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-num">НАМ</span>
+            <span class="stat-label">ДОВЕРЯЮТ</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-num">ARD</span>
+            <span class="stat-label">PLATFORM</span>
+        </div>
+    </div>
+
+    <div class="rules-container">
+        <h2>ПРАВИЛА ПОДАЧИ ДЕМО</h2>
+        <ul class="rules-list">
+            <li>Только авторский контент (без неочищенных сэмплов).</li>
+            <li>Качество записи не ниже 44.1 kHz / 16-bit.</li>
+            <li>Наличие обложки в разрешении 3000x3000px.</li>
+            <li>Указание всех соавторов и продюсеров.</li>
+        </ul>
+    </div>
+
+    <div class="stores">
+        <i class="fab fa-apple"></i>
+        <i class="fab fa-vk"></i>
+        <i class="fab fa-spotify"></i>
+        <i class="fab fa-yandex"></i>
+        <i class="fab fa-youtube"></i>
+    </div>
+
+    <a href="mailto:htmguidee@proton.me" class="btn">ОТПРАВИТЬ ДЕМО</a>
+
+    <footer>
+        © 2026 FLASHSOUND | ALL RIGHTS RESERVED
+    </footer>
+
+</body>
+</html>
